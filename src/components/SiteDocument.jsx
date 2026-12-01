@@ -30,6 +30,7 @@ export default function SiteDocument({ children, lang = "en" }) {
     return (
         <html lang={lang} className={poppins.variable}>
             <head>
+                <meta name="spr-verification" content="e318516b37a9e11" />
                 <meta name="msvalidate.01" content="39FB4E51B7F793D53D0D30CD346CB13F" />
                 <Script id="microsoft-clarity" strategy="lazyOnload">
                     {`(function(c,l,a,r,i,t,y){
