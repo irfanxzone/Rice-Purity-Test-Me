@@ -30,6 +30,7 @@ export default function SiteDocument({ children, lang = "en" }) {
     return (
         <html lang={lang} className={poppins.variable}>
             <head>
+                <meta name="publisuites-verify-code" content="aHR0cHM6Ly9yaWNlcHVyaXR5dGVzdG1lLmNvbQ==" />
                 <meta name="verify-getalink" content="verify-getalink-13210" />
                 <meta name="spr-verification" content="e318516b37a9e11" />
                 <meta name="msvalidate.01" content="39FB4E51B7F793D53D0D30CD346CB13F" />
