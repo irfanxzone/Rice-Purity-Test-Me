@@ -113,7 +113,7 @@ export const SeoContent = () => {
                     <li>Starting from a simple test, it became a new social bonding tool that lets people connect and share their experiences.</li>
                     <li>The test reflects the changing norms of culture, things once considered unpleasant are now becoming normal.</li>
                     <li>Cultural attitudes towards different social behaviors change the way people judge their score.</li>
-                    <li>Trending content on Reddit, Instagram, and most probably TikTok has turned this simple test into a trending tradition.</li>
+                    <li>Trending content on Reddit, Instagram, and most probably TikTok has turned this simple test into a trending tradition. Score reveals and reaction videos for the Rice Purity Test are everywhere on TikTok, and if you find one worth keeping, a free <a href="https://tiktokdownloader.ph/" className="rpt-interlink">TikTok video downloader</a> lets you save it in HD without the watermark.</li>
                     <li>The purpose of the test is to engage in a fun activity, but people are still stuck in peer pressure of being judged by others.</li>
                 </ul>
                 <h3 className="mt-8 font-heading text-xl font-semibold text-neutral-900">Different Versions of Rice Test?</h3>
