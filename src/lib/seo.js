@@ -10,8 +10,8 @@ export const PAGES = [
     "description": "Take the 100-question Rice Purity Test. Tick what you've done and get your purity score instantly. Free, anonymous, answers stay in your browser.",
     "type": "website",
     "absoluteTitle": true,
-    "published": "2026-11-08T17:50:45+05:00",
-    "modified": "2026-11-08T17:50:45+05:00"
+    "published": "2026-12-25T22:27:02+05:00",
+    "modified": "2026-12-25T22:27:02+05:00"
   },
   {
     "path": "/76-rice-purity-test",
